@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "openverse:77157652-c4f2-49d4-885c-790647396937",
+  "source": "openverse",
+  "provider": "jamendo",
+  "title": "Trance symphony",
+  "artist": "Atomic cat",
+  "artistUrl": "https://www.jamendo.com/artist/2034/atomic.cat",
+  "album": "A call from Hope",
+  "pageUrl": "https://www.jamendo.com/track/13915",
+  "audioUrl": "https://prod-1.storage.jamendo.com/?trackid=13915&format=mp32",
+  "fileName": "Atomic cat - Trance symphony.mp3",
+  "license": {
+    "code": "by-nc-nd",
+    "version": "3.0",
+    "label": "CC BY-NC-ND 3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "attribution": true,
+    "commercial": false,
+    "derivatives": false,
+    "shareAlike": false,
+    "publicDomain": false
+  },
+  "genre": "Trance",
+  "tags": [
+    "energetic",
+    "instrumental",
+    "neutral",
+    "speed_high"
+  ],
+  "analysis": {
+    "durationSec": 288.67,
+    "bpm": 143,
+    "bpmConfidence": 0.73,
+    "beatOffset": 0.002,
+    "key": {
+      "name": "Em",
+      "camelot": "9A",
+      "confidence": 0.82
+    },
+    "rmsDb": -10.5,
+    "analyzer": "pulsar-dj/analysis-worker 0.1"
+  },
+  "added": "2026-12-03"
+}
