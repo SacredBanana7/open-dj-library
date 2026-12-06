@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "openverse:0b94b341-14a0-4f79-b0cd-991fd142ea2e",
+  "source": "openverse",
+  "provider": "jamendo",
+  "title": "UndErgrOUnd tEchnO - psychIc sIck pAnIc - TEchno Wizard t__hiroto",
+  "artist": "UndErgrOUnd tEchnO - rOAchEs pItchEs - Techno Wizard t__hiroto",
+  "artistUrl": "https://www.jamendo.com/artist/415062/t_hiroto",
+  "album": "UndErgrOUnd tEchnO - rOAchEs pItchEs - Techno Wizard t__hiroto",
+  "pageUrl": "https://www.jamendo.com/track/986237",
+  "audioUrl": "https://prod-1.storage.jamendo.com/?trackid=986237&format=mp32",
+  "fileName": "UndErgrOUnd tEchnO - rOAchEs pItchEs - Techno Wizard t__hiroto - UndErgrOUnd tEchnO - psychIc sIck pAnIc - TEchno Wizard.mp3",
+  "license": {
+    "code": "by-nc-nd",
+    "version": "2.1",
+    "label": "CC BY-NC-ND 2.1 JP",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/2.1/jp/",
+    "attribution": true,
+    "commercial": false,
+    "derivatives": false,
+    "shareAlike": false,
+    "publicDomain": false
+  },
+  "genre": "Techno",
+  "tags": [
+    "instrumental",
+    "speed_medium"
+  ],
+  "analysis": {
+    "durationSec": 309.21,
+    "bpm": 120,
+    "bpmConfidence": 0.4,
+    "beatOffset": 1.6284,
+    "key": {
+      "name": "F#",
+      "camelot": "2B",
+      "confidence": 0.21
+    },
+    "rmsDb": -11.6,
+    "analyzer": "pulsar-dj/analysis-worker 0.1"
+  },
+  "added": "2026-12-06"
+}
