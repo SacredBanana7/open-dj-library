@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "openverse:600121e8-002c-45e5-9e9f-e4e38a215745",
+  "source": "openverse",
+  "provider": "jamendo",
+  "title": "Ambient Yoga Meditation Chillout Relax Wellness Blue Ocean Atmosphere Theme 008",
+  "artist": "PremiumMusic (Instrumental Version)",
+  "artistUrl": "https://www.jamendo.com/artist/420766/PremiumMusic",
+  "album": "Ambient Yoga Meditation Chillout Relax Wellness Blue Ocean",
+  "pageUrl": "https://www.jamendo.com/track/986010",
+  "audioUrl": "https://prod-1.storage.jamendo.com/?trackid=986010&format=mp32",
+  "fileName": "PremiumMusic (Instrumental Version) - Ambient Yoga Meditation Chillout Relax Wellness Blue Ocean Atmosphere Theme 008.mp3",
+  "license": {
+    "code": "by-nc-nd",
+    "version": "3.0",
+    "label": "CC BY-NC-ND 3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "attribution": true,
+    "commercial": false,
+    "derivatives": false,
+    "shareAlike": false,
+    "publicDomain": false
+  },
+  "genre": "Ambient",
+  "tags": [
+    "happy",
+    "instrumental",
+    "neutral",
+    "speed_low",
+    "spiritual",
+    "travel"
+  ],
+  "analysis": {
+    "durationSec": 155.45,
+    "bpm": 161.86,
+    "bpmConfidence": 0.39,
+    "beatOffset": 0.9477,
+    "key": {
+      "name": "D",
+      "camelot": "10B",
+      "confidence": 0.9
+    },
+    "rmsDb": -21,
+    "analyzer": "pulsar-dj/analysis-worker 0.1"
+  },
+  "added": "2026-12-21"
+}

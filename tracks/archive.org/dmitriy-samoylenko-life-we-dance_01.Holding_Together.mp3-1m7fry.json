@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "archive.org:dmitriy-samoylenko-life-we-dance/01.Holding Together.mp3",
+  "source": "archive.org",
+  "title": "Holding Together",
+  "artist": "Dmitriy Samoylenko",
+  "album": "The Life We Dance",
+  "pageUrl": "https://archive.org/details/dmitriy-samoylenko-life-we-dance",
+  "audioUrl": "https://archive.org/download/dmitriy-samoylenko-life-we-dance/01.Holding%20Together.mp3",
+  "fileName": "01.Holding Together.mp3",
+  "sizeBytes": 10690156,
+  "license": {
+    "code": "by-sa",
+    "version": "3.0",
+    "label": "CC BY-SA 3.0",
+    "url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": true,
+    "commercial": true,
+    "derivatives": true,
+    "shareAlike": true,
+    "publicDomain": false
+  },
+  "genre": "Ambient",
+  "tags": [
+    "Ambient",
+    "Dmitriy Samoylenko",
+    "New Age",
+    "Psy-Ambient",
+    "Smooth Jazz",
+    "Synthpop"
+  ],
+  "analysis": {
+    "durationSec": 256.5,
+    "bpm": 154,
+    "bpmConfidence": 0.38,
+    "beatOffset": 1.093,
+    "key": {
+      "name": "A#",
+      "camelot": "6B",
+      "confidence": 0.85
+    },
+    "rmsDb": -12.4,
+    "analyzer": "pulsar-dj/analysis-worker 0.1"
+  },
+  "added": "2026-12-21"
+}

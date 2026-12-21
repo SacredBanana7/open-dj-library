@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "openverse:5a9701b2-b4f4-40c8-9698-a07d35b8002c",
+  "source": "openverse",
+  "provider": "jamendo",
+  "title": "Ambient Yoga Meditation Chillout Relax Wellness Moonlights Atmosphere Theme 005",
+  "artist": "PremiumMusic (Instrumental Version)",
+  "artistUrl": "https://www.jamendo.com/artist/420766/PremiumMusic",
+  "album": "Ambient Yoga Meditation Chillout Relax Wellness Blue Ocean",
+  "pageUrl": "https://www.jamendo.com/track/986009",
+  "audioUrl": "https://prod-1.storage.jamendo.com/?trackid=986009&format=mp32",
+  "fileName": "PremiumMusic (Instrumental Version) - Ambient Yoga Meditation Chillout Relax Wellness Moonlights Atmosphere Theme 005.mp3",
+  "license": {
+    "code": "by-nc-nd",
+    "version": "3.0",
+    "label": "CC BY-NC-ND 3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "attribution": true,
+    "commercial": false,
+    "derivatives": false,
+    "shareAlike": false,
+    "publicDomain": false
+  },
+  "genre": "Ambient",
+  "tags": [
+    "happy",
+    "instrumental",
+    "neutral",
+    "speed_low",
+    "spiritual",
+    "travel"
+  ],
+  "analysis": {
+    "durationSec": 151.54,
+    "bpm": 139.6,
+    "bpmConfidence": 0.4,
+    "beatOffset": 1.5459,
+    "key": {
+      "name": "D",
+      "camelot": "10B",
+      "confidence": 0.88
+    },
+    "rmsDb": -20.9,
+    "analyzer": "pulsar-dj/analysis-worker 0.1"
+  },
+  "added": "2026-12-21"
+}

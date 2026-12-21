@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "id": "openverse:b7f3e0ee-7254-48f9-b957-e077a9c1b42d",
+  "source": "openverse",
+  "provider": "jamendo",
+  "title": "Used To Be (Ambient Mix)",
+  "artist": "XL Ant",
+  "artistUrl": "https://www.jamendo.com/artist/5422/xl.ant",
+  "album": "XL Ant",
+  "pageUrl": "https://www.jamendo.com/track/38674",
+  "audioUrl": "https://prod-1.storage.jamendo.com/?trackid=38674&format=mp32",
+  "fileName": "XL Ant - Used To Be (Ambient Mix).mp3",
+  "license": {
+    "code": "by-nc-nd",
+    "version": "3.0",
+    "label": "CC BY-NC-ND 3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "attribution": true,
+    "commercial": false,
+    "derivatives": false,
+    "shareAlike": false,
+    "publicDomain": false
+  },
+  "genre": "Ambient",
+  "tags": [
+    "advertising",
+    "documentary",
+    "instrumental",
+    "neutral",
+    "peaceful",
+    "speed_medium",
+    "synthesizer"
+  ],
+  "analysis": {
+    "durationSec": 420.11,
+    "bpm": 163.8,
+    "bpmConfidence": 0.39,
+    "beatOffset": 0.3938,
+    "key": {
+      "name": "Em",
+      "camelot": "9A",
+      "confidence": 0.63
+    },
+    "rmsDb": -15.6,
+    "analyzer": "pulsar-dj/analysis-worker 0.1"
+  },
+  "added": "2026-12-21"
+}

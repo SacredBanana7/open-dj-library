@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "openverse:01994f3f-2369-46dd-bc85-80d89e0f2402",
+  "source": "openverse",
+  "provider": "jamendo",
+  "title": "Ambient Deep House",
+  "artist": "Jackson Frost",
+  "artistUrl": "https://www.jamendo.com/artist/551289/Jackson_Frost_(2)",
+  "album": "Ambient Deep House",
+  "pageUrl": "https://www.jamendo.com/track/2134227",
+  "audioUrl": "https://prod-1.storage.jamendo.com/?trackid=2134227&format=mp32",
+  "fileName": "Jackson Frost - Ambient Deep House.mp3",
+  "license": {
+    "code": "by-nc-nd",
+    "version": "3.0",
+    "label": "CC BY-NC-ND 3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "attribution": true,
+    "commercial": false,
+    "derivatives": false,
+    "shareAlike": false,
+    "publicDomain": false
+  },
+  "genre": "Ambient",
+  "tags": [
+    "clubbing",
+    "instrumental",
+    "neutral",
+    "speed_medium",
+    "synthesizer",
+    "upbeat"
+  ],
+  "analysis": {
+    "durationSec": 174.63,
+    "bpm": 116,
+    "bpmConfidence": 1,
+    "beatOffset": 0.1965,
+    "key": {
+      "name": "A#m",
+      "camelot": "3A",
+      "confidence": 0.85
+    },
+    "rmsDb": -12.8,
+    "analyzer": "pulsar-dj/analysis-worker 0.1"
+  },
+  "added": "2026-12-21"
+}

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "archive.org:dmitriy-samoylenko-life-we-dance/02.Pattern One.mp3",
+  "source": "archive.org",
+  "title": "Pattern One",
+  "artist": "Dmitriy Samoylenko",
+  "album": "The Life We Dance",
+  "pageUrl": "https://archive.org/details/dmitriy-samoylenko-life-we-dance",
+  "audioUrl": "https://archive.org/download/dmitriy-samoylenko-life-we-dance/02.Pattern%20One.mp3",
+  "fileName": "02.Pattern One.mp3",
+  "sizeBytes": 13789314,
+  "license": {
+    "code": "by-sa",
+    "version": "3.0",
+    "label": "CC BY-SA 3.0",
+    "url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": true,
+    "commercial": true,
+    "derivatives": true,
+    "shareAlike": true,
+    "publicDomain": false
+  },
+  "genre": "Ambient",
+  "tags": [
+    "Ambient",
+    "Dmitriy Samoylenko",
+    "New Age",
+    "Psy-Ambient",
+    "Smooth Jazz",
+    "Synthpop"
+  ],
+  "analysis": {
+    "durationSec": 334,
+    "bpm": 139.5,
+    "bpmConfidence": 0.39,
+    "beatOffset": 1.6183,
+    "key": {
+      "name": "F",
+      "camelot": "7B",
+      "confidence": 0.76
+    },
+    "rmsDb": -11.1,
+    "analyzer": "pulsar-dj/analysis-worker 0.1"
+  },
+  "added": "2026-12-21"
+}

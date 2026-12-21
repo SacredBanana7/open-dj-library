@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "openverse:2abfca51-d12e-48c5-8d79-8ef523cee9a6",
+  "source": "openverse",
+  "provider": "jamendo",
+  "title": "Ambient Minimal Electronic Futuristic Technology Business Intelligence Theme",
+  "artist": "PremiumMusic (Instrumental Version)",
+  "artistUrl": "https://www.jamendo.com/artist/420766/PremiumMusic",
+  "album": "Ambient Electronic Futuristic Technology Business Customer",
+  "pageUrl": "https://www.jamendo.com/track/987203",
+  "audioUrl": "https://prod-1.storage.jamendo.com/?trackid=987203&format=mp32",
+  "fileName": "PremiumMusic (Instrumental Version) - Ambient Minimal Electronic Futuristic Technology Business Intelligence Theme.mp3",
+  "license": {
+    "code": "by-nc-nd",
+    "version": "3.0",
+    "label": "CC BY-NC-ND 3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "attribution": true,
+    "commercial": false,
+    "derivatives": false,
+    "shareAlike": false,
+    "publicDomain": false
+  },
+  "genre": "Ambient",
+  "tags": [
+    "advertising",
+    "inspirational",
+    "instrumental",
+    "minimal",
+    "neutral",
+    "speed_medium"
+  ],
+  "analysis": {
+    "durationSec": 187.52,
+    "bpm": 162.66,
+    "bpmConfidence": 0.58,
+    "beatOffset": 0.9813,
+    "key": {
+      "name": "Em",
+      "camelot": "9A",
+      "confidence": 0.77
+    },
+    "rmsDb": -16.8,
+    "analyzer": "pulsar-dj/analysis-worker 0.1"
+  },
+  "added": "2026-12-21"
+}
