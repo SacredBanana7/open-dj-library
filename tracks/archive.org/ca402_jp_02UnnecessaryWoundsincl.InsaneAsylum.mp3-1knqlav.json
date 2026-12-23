@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "id": "archive.org:ca402_jp/02UnnecessaryWoundsincl.InsaneAsylum.mp3",
+  "source": "archive.org",
+  "title": "02 Unnecessary Wounds (incl. Insane Asylum)",
+  "artist": "Joxfield ProjeX",
+  "album": "ca402 - Joxfield ProjeX - Smorgasbord - Oddities and Rarities 2005-2010",
+  "pageUrl": "https://archive.org/details/ca402_jp",
+  "audioUrl": "https://archive.org/download/ca402_jp/02UnnecessaryWoundsincl.InsaneAsylum.mp3",
+  "fileName": "02UnnecessaryWoundsincl.InsaneAsylum.mp3",
+  "sizeBytes": 23646218,
+  "license": {
+    "code": "by-nc-nd",
+    "version": "3.0",
+    "label": "CC BY-NC-ND 3.0",
+    "url": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "attribution": true,
+    "commercial": false,
+    "derivatives": false,
+    "shareAlike": false,
+    "publicDomain": false
+  },
+  "genre": "Trance",
+  "tags": [
+    "orchestral",
+    "contemporary",
+    "noise",
+    "lounge",
+    "ambient",
+    "experimental",
+    "psychedelic",
+    "trance",
+    "spoken word",
+    "easy listening"
+  ],
+  "analysis": {
+    "durationSec": 591.12,
+    "bpm": 120.72,
+    "bpmConfidence": 0.39,
+    "beatOffset": 1.5129,
+    "key": {
+      "name": "G",
+      "camelot": "9B",
+      "confidence": 0.75
+    },
+    "rmsDb": -14.5,
+    "analyzer": "pulsar-dj/analysis-worker 0.1"
+  },
+  "added": "2026-12-23"
+}

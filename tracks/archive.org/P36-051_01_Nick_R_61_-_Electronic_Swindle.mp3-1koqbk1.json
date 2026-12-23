@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "id": "archive.org:P36-051/01_Nick_R_61_-_Electronic_Swindle.mp3",
+  "source": "archive.org",
+  "title": "Electronic Swindle",
+  "artist": "Nick R 61",
+  "album": "[50+1] An Electronic Swindle",
+  "pageUrl": "https://archive.org/details/P36-051",
+  "audioUrl": "https://archive.org/download/P36-051/01_Nick_R_61_-_Electronic_Swindle.mp3",
+  "fileName": "01_Nick_R_61_-_Electronic_Swindle.mp3",
+  "sizeBytes": 8914294,
+  "license": {
+    "code": "by-nc-nd",
+    "version": "3.0",
+    "label": "CC BY-NC-ND 3.0",
+    "url": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "attribution": true,
+    "commercial": false,
+    "derivatives": false,
+    "shareAlike": false,
+    "publicDomain": false
+  },
+  "genre": "Dubstep",
+  "tags": [
+    "Abstract",
+    "Electro",
+    "IDM",
+    "Dubstep",
+    "Drum & Bass",
+    "Breakcore",
+    "Glitch",
+    "Experimental"
+  ],
+  "analysis": {
+    "durationSec": 208.85,
+    "bpm": 141.5,
+    "bpmConfidence": 0.38,
+    "beatOffset": 0.3676,
+    "key": {
+      "name": "Dm",
+      "camelot": "7A",
+      "confidence": 0.42
+    },
+    "rmsDb": -11.9,
+    "analyzer": "pulsar-dj/analysis-worker 0.1"
+  },
+  "added": "2026-12-23"
+}

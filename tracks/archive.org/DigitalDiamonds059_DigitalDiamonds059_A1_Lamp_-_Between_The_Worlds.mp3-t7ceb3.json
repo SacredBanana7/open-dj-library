@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "id": "archive.org:DigitalDiamonds059/[DigitalDiamonds059]_A1_Lampé_-_Between_The_Worlds.mp3",
+  "source": "archive.org",
+  "title": "Between The Worlds",
+  "artist": "Lampé",
+  "album": "Between The Worlds EP",
+  "pageUrl": "https://archive.org/details/DigitalDiamonds059",
+  "audioUrl": "https://archive.org/download/DigitalDiamonds059/%5BDigitalDiamonds059%5D_A1_Lamp%C3%A9_-_Between_The_Worlds.mp3",
+  "fileName": "[DigitalDiamonds059]_A1_Lampé_-_Between_The_Worlds.mp3",
+  "sizeBytes": 15945202,
+  "license": {
+    "code": "by-nd",
+    "version": "4.0",
+    "label": "CC BY-ND 4.0",
+    "url": "http://creativecommons.org/licenses/by-nd/4.0/",
+    "attribution": true,
+    "commercial": true,
+    "derivatives": false,
+    "shareAlike": false,
+    "publicDomain": false
+  },
+  "genre": "Trance",
+  "tags": [
+    "Lampe",
+    "Joseph Disco",
+    "Techtrance",
+    "Trance",
+    "Melody",
+    "Proggy",
+    "Progressive",
+    "Remix",
+    "german",
+    "music"
+  ],
+  "analysis": {
+    "durationSec": 389.56,
+    "bpm": 125,
+    "bpmConfidence": 1,
+    "beatOffset": 1.0076,
+    "key": {
+      "name": "D",
+      "camelot": "10B",
+      "confidence": 0.84
+    },
+    "rmsDb": -11,
+    "analyzer": "pulsar-dj/analysis-worker 0.1"
+  },
+  "added": "2026-12-23"
+}
