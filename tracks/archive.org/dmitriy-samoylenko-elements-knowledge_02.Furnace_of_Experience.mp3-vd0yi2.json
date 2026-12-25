@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "id": "archive.org:dmitriy-samoylenko-elements-knowledge/02.Furnace of Experience.mp3",
+  "source": "archive.org",
+  "title": "Furnace of Experience",
+  "artist": "Dmitriy Samoylenko",
+  "album": "The Elements of Knowledge",
+  "pageUrl": "https://archive.org/details/dmitriy-samoylenko-elements-knowledge",
+  "audioUrl": "https://archive.org/download/dmitriy-samoylenko-elements-knowledge/02.Furnace%20of%20Experience.mp3",
+  "fileName": "02.Furnace of Experience.mp3",
+  "sizeBytes": 24203960,
+  "license": {
+    "code": "by-sa",
+    "version": "3.0",
+    "label": "CC BY-SA 3.0",
+    "url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": true,
+    "commercial": true,
+    "derivatives": true,
+    "shareAlike": true,
+    "publicDomain": false
+  },
+  "genre": "Ambient",
+  "tags": [
+    "Ambient",
+    "Ancient",
+    "Consciousness",
+    "Dmitriy Samoylenko",
+    "Light",
+    "Mystic",
+    "New Age",
+    "Smooth Jazz",
+    "Space",
+    "Spiritual",
+    "Wise",
+    "World"
+  ],
+  "analysis": {
+    "durationSec": 600.03,
+    "bpm": 162.84,
+    "bpmConfidence": 0.37,
+    "beatOffset": 0.5232,
+    "key": {
+      "name": "Gm",
+      "camelot": "6A",
+      "confidence": 0.79
+    },
+    "rmsDb": -16.5,
+    "analyzer": "pulsar-dj/analysis-worker 0.1"
+  },
+  "added": "2026-12-25"
+}
